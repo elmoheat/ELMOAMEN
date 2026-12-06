@@ -1104,8 +1104,18 @@ ${ADMIN_TABS.map(([t, n]) => `<button data-do="tab:${t}" class="${state.adminTab
   });
 
   /* ---------- 3.9 التنقل بين الصفحات ---------- */
+  let landing = true; /* أول فتح للموقع */
   function showView(keep) {
-    const h = location.hash.slice(1), isMenu = KEYS.includes(h);
+    let h = location.hash.slice(1);
+    /* الموقع يفتح دايماً على الرئيسية: لو الرابط فيه منيو (#sadat / #other) نشيله ونعرض الرئيسية */
+    if (landing) {
+      landing = false;
+      if (KEYS.includes(h)) {
+        h = '';
+        try { history.replaceState(null, '', location.pathname + location.search); } catch (e) { location.hash = ''; }
+      }
+    }
+    const isMenu = KEYS.includes(h);
     document.body.dataset.m = isMenu ? h : '';
     if (h === 'admin') renderAdmin();
     else if (h === 'contact') renderContact();

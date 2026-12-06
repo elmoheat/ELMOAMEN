@@ -346,8 +346,8 @@ section h2 {
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill,minmax(260px,1fr));
-  gap: 1rem;
+  grid-template-columns: minmax(0,1fr);
+  gap: 1.25rem;
   margin-top: 1rem
 }
 
@@ -374,7 +374,8 @@ section h2 {
 }
 
 .it h3 {
-  font: 700 1rem/1.4 Cairo, sans-serif
+  font: 700 1.2rem/1.4 Cairo, sans-serif;
+  overflow-wrap: anywhere
 }
 
 .it small {
@@ -544,7 +545,8 @@ body {
   inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover
+  object-fit: cover;
+  object-position: center
 }
 
 .it .im, .th, .cb {
@@ -592,27 +594,6 @@ body {
   border: 2px dashed var(--r)
 }
 
-.grid {
-  grid-template-columns: repeat(auto-fill,minmax(220px,1fr))
-}
-
-@media(max-width:520px) {
-  .grid {
-    grid-template-columns: 1fr 1fr;
-    gap: .7rem
-  }
-  .it h3 {
-    font-size: .9rem
-  }
-  .pr {
-    font-size: 1.15rem
-  }
-  .add {
-    font-size: .85rem;
-    padding: .4rem
-  }
-}
-
 .pg {
   display: flex;
   align-items: center;
@@ -637,6 +618,11 @@ body {
 
 .sec {
   animation: sw .35s ease both
+}
+
+.sec, .pg {
+  max-width: 720px;
+  margin-inline: auto
 }
 
 @keyframes sw {
@@ -1262,12 +1248,18 @@ body, #sp {
 }
 
 .it, .cx {
-  aspect-ratio: 1/1;
   border-radius: 1.2rem;
   box-shadow: 0 18px 24px -12px rgba(194,65,12,.55)
 }
 
+.cx {
+  aspect-ratio: 1/1
+}
+
+/* كارد المنتج: بعرض المتاح بالكامل في صف مستقل، مربع على الموبايل و4:3 على الشاشات الأوسع */
 .it {
+  aspect-ratio: 1/1;
+  min-width: 0;
   display: block;
   position: relative;
   background: #fff;
@@ -1288,8 +1280,8 @@ body, #sp {
 .it .bo {
   position: absolute;
   inset: auto 0 0;
-  padding: 2.4rem .7rem .7rem;
-  background: linear-gradient(transparent,rgba(30,12,2,.9) 60%);
+  padding: 3.2rem 1rem 1rem;
+  background: linear-gradient(transparent,rgba(30,12,2,.9) 55%);
   display: grid;
   grid-template-columns: 1fr auto;
   align-items: center;
@@ -1309,7 +1301,7 @@ body, #sp {
 .it .pr {
   color: #fff;
   margin: 0;
-  font-size: 1.2rem
+  font-size: 1.5rem
 }
 
 .it .pr s {
@@ -1320,8 +1312,8 @@ body, #sp {
 .it .add {
   width: auto;
   margin: 0;
-  padding: .3rem .9rem;
-  font-size: .85rem
+  padding: .5rem 1.5rem;
+  font-size: 1rem
 }
 
 .bd {
@@ -1330,12 +1322,14 @@ body, #sp {
 }
 
 .it.of {
+  aspect-ratio: auto;
   background: #FFF3E6;
   border: 2px dashed var(--ob)
 }
 
 .it.of .bo {
-  inset: 0;
+  position: static;
+  padding: 1.6rem 1rem;
   background: none;
   display: flex;
   flex-direction: column;
@@ -1690,4 +1684,14 @@ body, #sp {
   display: block;
   width: 100%;
   height: auto;
+}
+
+/* تابلت وديسكتوب: كارد واحد في كل صف بنسبة 4:3 (ما بيتمددش لعرض الشاشة كلها) */
+@media(min-width:640px) {
+  .it {
+    aspect-ratio: 4/3
+  }
+  .it h3 {
+    font-size: 1.35rem
+  }
 }
