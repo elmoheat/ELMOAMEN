@@ -1,4 +1,3 @@
-
 window.CONFIG = {
   logo: 'logo.webp',
   phone: '15543',
@@ -174,10 +173,7 @@ window.IMAGES_SADAT = {
   'تومية كبير': 'tom.jpg',
   'كاوسلو كبير': 'cool.jpg',
   'كاوسلو صغير': 'cool.jpg',
-  'أرز بسمتي صغير': 'r.jpeg',
-  'أرز بسمتي كبير': 'r.jpeg',
   'تومية سبايسي كبير': 'toms.jpg',
-  'باكيت بطاطس كبير': 'baket.webp',
   'طحينة صغيرة': 'tehina.jpg',
   'طحينة كبيرة': 'tehina.jpg',
   'تومية سبايسي صغير': 'toms.jpg',
@@ -191,23 +187,29 @@ window.IMAGES_SADAT = {
   'كاستر شوكولاتة': 'fdsvs.jpg',
   'مياه صغيرة': 'wa.jpg',
   'كولا': 'cocas.jpg',
-  'كبدة بلدي':'qbda.jpg',
-  'كبدة فرنساوي وسط':'gf.jpg',
-  'كبدة فرنساوي كبير':'gf.jpg',
-  'أرز بسمتي كبدة صغير':'ghx.webp',
-  'أرز بسمتي كبدة كبير':'ghx.webp',
-  'كيلو كبدة':'gd.jpg',
-  'إضافة كبدة':'gd.jpg',
-  'نصف كيلو كبدة':'gd.jpg',
-  'ربع كيلو كبدة':'gd.jpg',
-  'فرانشيسكوا':'ooop.webp',
-  'سوبر بريم':'ooop.webp',
-  'ربع كبدة':'gd.jpg',
-  'إضافة سجق':'f.jpg',
-  'إضافة لحمة':'v.jpg',
-  'إضافة فراخ':'B.jpg',
-  'عيش توست':'i.jpg',
- 
+  'كبدة بلدي': 'qbda.jpg',
+  'كبدة فرنساوي وسط': 'gf.jpg',
+  'كبدة فرنساوي كبير': 'gf.jpg',
+  'أرز بسمتي كبدة صغير': 'ghx.webp',
+  'أرز بسمتي كبدة كبير': 'ghx.webp',
+  'كيلو كبدة': 'gd.jpg',
+  'إضافة كبدة': 'gd.jpg',
+  'نصف كيلو كبدة': 'gd.jpg',
+  'ربع كيلو كبدة': 'gd.jpg',
+  'فرانشيسكوا': 'ooop.webp',
+  'سوبر بريم': 'ooop.webp',
+  'ربع كبدة': 'gd.jpg',
+  'إضافة سجق': 'f.jpg',
+  'إضافة لحمة': 'v.jpg',
+  'إضافة فراخ': 'B.jpg',
+  'عيش توست': 'i.jpg',
+  'أرز بسمتي صغير': 'ggg.jpeg',
+  'أرز بسمتي كبير': 'ggg.jpeg',
+  'مخلل صغير': 'makh.jpg',
+  'مخلل كبير': 'makh.jpg',
+  'باكيت بطاطس صغير': 'baket.webp',
+  'باكيت بطاطس كبير': 'baket.webp',
+  'كولا 7': '7.jpg'
 };
 
 window.LIMITED_OFFERS = {
@@ -225,6 +227,7 @@ window.LIMITED_OFFERS = {
     { id: 'off9', name: '2 كريب بطاطس اضافة استربس', price: 99, img: '2 crep.webp' }
   ]
 };
+
 window.MENU = {
   sadat: {
     title: 'منيو السادات',
@@ -333,7 +336,7 @@ window.MENU = {
       { id: 'em', title: 'إضافة لحوم', icon: '🥓', items: [
         { name: 'إضافة فراخ', price: 35 },
         { name: 'إضافة لحمة', price: 30 },
-        { name: 'إضافة كبدة', price: 30 },
+        { name: 'إضافة كبدة', price: 25 },
         { name: 'إضافة سجق', price: 30 }
       ] },
       { id: 'b', title: 'الكبدة', icon: '🍖', items: [
@@ -351,7 +354,7 @@ window.MENU = {
         { name: 'فراخ سوري كبير', price: 85 },
         { name: 'فراخ فينو', price: 90 },
         { name: 'كايزر 3 قطع فراخ', price: 150 },
-        { name: 'سوري بطاطس', price: 38 },
+        { name: 'سوري بطاطس', price: 30 },
         { name: 'بطاطس فينو صغير', price: 35 },
         { name: 'بطاطس فينو كبير', price: 40 },
         { name: 'فينو موتزريلا كبير', price: 50 }
@@ -417,7 +420,7 @@ window.MENU = {
         { name: 'مخلل صغير', price: 10 },
         { name: 'مخلل كبير', price: 20 },
         { name: 'باكيت بطاطس صغير', price: 25 },
-        { name: 'باكيت بطاطس كبير', price: 30 },
+        { name: 'باكيت بطاطس كبير', price: 35 },
         { name: 'طحينة صغيرة', price: 10 },
         { name: 'طحينة كبيرة', price: 15 }
       ] },
@@ -441,8 +444,7 @@ window.MENU = {
         { name: 'تشيز برجر لحمة', price: 95 },
         { name: 'برجر فراخ دبل', price: 150 },
         { name: 'برجر لحمة دبل', price: 155 },
-        { name: 'إضافة دبل', price: 10 },
-        { name: 'إضافة جبنة', price: 10 }
+        
       ] },
       { id: 'd', title: 'الحلو', icon: '🍮', items: [
         { name: 'أرز بلبن سادة', price: 20 },
@@ -456,8 +458,7 @@ window.MENU = {
       ] },
       { id: 'w', title: 'المشروبات والمثلجات', icon: '🥤', items: [
         { name: 'مياه صغيرة', price: 10 },
-        { name: 'كولا 7', price: 25 },
-        { name: 'لا كولا', price: 25 }
+        { name: 'كولا 7', price: 25 }
       ] }
     ]
   },
@@ -532,7 +533,7 @@ window.MENU = {
         { name: 'باكيت بطاطس وسط', price: 30 },
         { name: 'كريب شيش', price: 85 },
         { name: 'كريب كومبو', price: 150 },
-        { name: 'كريب ميكس جبن', price: 90 }
+        { name: 'كريب ميكس جبن', price: 75 }
       ] },
       { id: 'ec', title: 'إضافات كريب', icon: '🧀', items: [
         { name: 'إضافة جبنة', price: 25 },
@@ -546,7 +547,7 @@ window.MENU = {
         { name: 'بطاطس إضافة بانية', price: 80 },
         { name: 'بطاطس إضافة فراخ', price: 80 },
         { name: 'بطاطس إضافة كفتة', price: 75 },
-        { name: 'بطاطس إضافة سجق', price: 75 },
+        { name: 'بطاطس إضافة سجق', price: 80 },
         { name: 'بطاطس إضافة برجر', price: 80 },
         { name: 'بطاطس إضافة سوسيس', price: 80 },
         { name: 'لقمة كريب', price: 10 },
@@ -597,7 +598,7 @@ window.MENU = {
         { name: 'فتة مكسيكي كبير', price: 110 },
         { name: 'فتة كرسبي صغير', price: 95 },
         { name: 'فتة كرسبي كبير', price: 110 },
-        { name: 'فتة شاورما فراخ وسط', price: 30 }
+        { name: 'فتة شاورما فراخ وسط', price: 90 }
       ] },
       { id: 'mr', title: 'ركن الماريا', icon: '🫓', items: [
         { name: 'ماريا شاورما', price: 110 },
@@ -838,13 +839,13 @@ window.MENU = {
   function renderHome() {
     document.title = titles.home;
     const off = window.LIMITED_OFFERS;
- const offerCard = off ? `<a class="opt promo-pulse" href="#offers" style="position:relative;overflow:hidden;min-height:260px;">
+    const offerCard = off ? `<a class="opt promo-pulse" href="#offers">
       <span class="promo-tag">🔥 عرض خاص • 99 ج.م</span>
-      <img src="${LOGO}" alt="شعار المؤمن" style="position:absolute;top:18px;left:50%;transform:translateX(-50%);width:170px;height:170px;object-fit:contain;z-index:2;pointer-events:none;">
-      <div class="tx" style="position:absolute;left:16px;bottom:16px;right:auto;width:270px;max-width:75%;padding:14px;border-radius:14px;z-index:3;">
-        <h2 style="font-size:1.1rem;margin-bottom:4px;">${esc(off.title || 'عروض الـ 99 جنيه')}</h2>
-        <p style="font-size:0.8rem;margin-bottom:10px;">${esc(off.subtitle)}</p>
-        <span class="cta" style="font-size:0.85rem;padding:8px 14px;">شاهد العروض واطلب الآن</span>
+      <img class="lg" src="${LOGO}" alt="شعار المؤمن" width="300" height="300">
+      <div class="tx">
+        <h2>${esc(off.title || 'عروض الـ 99 جنيه')}</h2>
+        <p>${esc(off.subtitle)}</p>
+        <span class="cta">شاهد العروض واطلب الآن</span>
       </div>
     </a>` : '';
     $('#v').innerHTML = `<header class="top"><img src="${LOGO}" alt="شعار المؤمن"><b>المؤمن</b><a class="back" href="#contact">تواصل معنا</a></header>
@@ -855,7 +856,7 @@ window.MENU = {
 
   function renderOffersPage() {
     const off = window.LIMITED_OFFERS;
-    document.title = off.title + ' | المؤمن';
+    document.title = (off.title || 'عروض الـ 99 جنيه') + ' | المؤمن';
     const cards = off.items.map(i => `<article class="it">
       <span class="bd">عرض 99 ج</span>
       <div class="im"><img src="${esc(i.img)}" alt="${esc(i.name)}" loading="lazy"></div>
@@ -865,7 +866,7 @@ window.MENU = {
         <button class="cta add" data-off-add="${esc(i.id)}">أضف +</button>
       </div>
     </article>`).join('');
-    $('#v').innerHTML = `<nav class="nav"><div class="r"><img src="${LOGO}" alt="شعار المؤمن"><h1>${esc(off.title)}</h1><a class="back" href="#">الرئيسية</a><a class="back" href="#contact">تواصل معنا</a></div></nav>
+    $('#v').innerHTML = `<nav class="nav"><div class="r"><img src="${LOGO}" alt="شعار المؤمن"><h1>${esc(off.title || 'عروض الـ 99 جنيه')}</h1><a class="back" href="#">الرئيسية</a><a class="back" href="#contact">تواصل معنا</a></div></nav>
 <main>
 
   <section class="sec"><h2>${esc(off.subtitle)}</h2><div class="grid">${cards}</div></section>
@@ -1205,7 +1206,3 @@ ${ADMIN_TABS.map(([t, n]) => `<button data-do="tab:${t}" class="${state.adminTab
   showView(false);
   connect();
 })();
-
-
-
-
