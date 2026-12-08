@@ -1,11 +1,3 @@
-/* =====================================================================
-   المؤمن | منيو سلسلة مطاعم كشري المؤمن
-   الملف 3 أجزاء:
-   1) الإعدادات: أرقام وروابط
-   2) بيانات المنيو: عدّل الأسعار والأصناف من هنا فقط
-   3) منطق الموقع: العرض + السلة + الواتساب + لوحة الإدارة
-   ===================================================================== */
-
 
 window.CONFIG = {
   logo: 'logo.webp',
@@ -57,13 +49,13 @@ window.IMAGES = {
   'كريب كومبو': 'kombo.jpeg',
   'كريب ميكس جبن': 'mix cheese.webp',
   'بيتزا فراخ صغير': 'pizza ch s.jpeg',
-  'بيتزا فراخ كبير': 'pizza ch b.jpeg',
-  'بيتزا لحمة صغير': 'pizza meat s .webp',
-  'بيتزا لحمة كبير': 'pizza meat s .webp',
-  'بيتزا مارجريتا صغير': 'pizza mar.webp',
-  'بيتزا مارجريتا كبير': 'pizza mar.webp',
-  'بيتزا سجق صغير': 'pizza sogaq.webp',
-  'بيتزا سجق كبير': 'pizza sogaq.webp',
+  'بيتزا فراخ كبير': 'pizza ch s.jpeg',
+  'بيتزا لحمة صغير': 'pizza ch s.jpeg',
+  'بيتزا لحمة كبير': 'pizza ch s.jpeg',
+  'بيتزا مارجريتا صغير': 'pizza ch s.jpeg',
+  'بيتزا مارجريتا كبير': 'pizza ch s.jpeg',
+  'بيتزا سجق صغير': 'pizza ch s.jpeg',
+  'بيتزا سجق كبير': 'pizza ch s.jpeg',
   'ربع فرخة ورك': 'wrk.jpeg',
   'ربع فرخة صدر': 'sedr.jpeg',
   'نص فرخة شواية': 'half ch.jpeg',
@@ -85,7 +77,6 @@ window.IMAGES = {
   'كريب شاورما فراخ سادة': 'cheken sada.jpg',
   'كريب ميكس فراخ': 'mixs.jpg',
   'كريب بطاطس': 'botato.jpg',
-  'كريب بطاطس صغير': 'botato.jpg',
   'باكيت بطاطس صغير': 'baket.webp',
   'باكيت بطاطس وسط': 'baket.webp',
   'كريب شيش': 'tawog.jpg',
@@ -168,21 +159,67 @@ window.IMAGES_SADAT = {
   'فراخ فينو': 's krespy.jpeg',
   'فتة فاهيتا كبير': 'fahita.jpg',
   'فتة ميكسيكي كبير': 'fata mix.jpg',
-  'ماريا ميكسيكي': 'marya.jpeg'
+  'ماريا ميكسيكي': 'marya.jpeg',
+  'عيش توست': 'i.jpg',
+  'تقلية': 'taq.jpg',
+  'صلصة': 'salasa.jpg',
+  'شطة زيت': 'shata.jpg',
+  'خيار': 'qqs.jpg',
+  'سلطة': 'salad.jpg',
+  'مخلل': 'makh.jpg',
+  'حمص': 'homs.jpg',
+  'عدس': 'ads.jpg',
+  'دقة': 'daqa.jpg',
+  'طماطم متبلة': 'toma.jpg',
+  'تومية صغير': 'tom.jpg',
+  'تومية كبير': 'tom.jpg',
+  'كاوسلو كبير': 'cool.jpg',
+  'كاوسلو صغير': 'cool.jpg',
+  'أرز بسمتي صغير': 'r.jpeg',
+  'أرز بسمتي كبير': 'r.jpeg',
+  'تومية سبايسي كبير': 'toms.jpg',
+  'باكيت بطاطس كبير': 'baket.webp',
+  'طحينة صغيرة': 'tehina.jpg',
+  'طحينة كبيرة': 'tehina.jpg',
+  'تومية سبايسي صغير': 'toms.jpg',
+  'أرز بلبن سادة': 'rf.jpg',
+  'أرز بلبن فرن': 'ghs.jpg',
+  'أرز بلبن مكسرات': 'rbc.jpg',
+  'أرز بلبن قشطة وعسل': 'nbvc.jpg',
+  'أرز بلبن لوتس': 'lots.webp',
+  'أم علي': 'um.jpg',
+  'كاستر سادة': 'ksa.jpg',
+  'كاستر شوكولاتة': 'fdsvs.jpg',
+  'مياه صغيرة': 'wa.jpg',
+  'كولا': 'cocas.jpg',
+  'كبدة بلدي':'qbda.jpg',
+  'كبدة فرنساوي وسط':'gf.jpg',
+  'كبدة فرنساوي كبير':'gf.jpg',
+  'أرز بسمتي كبدة صغير':'ghx.webp',
+  'أرز بسمتي كبدة كبير':'ghx.webp',
+  'كيلو كبدة':'gd.jpg',
+  'إضافة كبدة':'gd.jpg',
+  'نصف كيلو كبدة':'gd.jpg',
+  'ربع كيلو كبدة':'gd.jpg',
+  'فرانشيسكوا':'ooop.webp',
+  'سوبر بريم':'ooop.webp',
+  '':'',
+ 
 };
 
 window.LIMITED_OFFERS = {
   subtitle: 'عروض الـ 99 جنيه — لفترة محدودة جداً!',
   banner: 'offer99-banner.jpeg',
   items: [
-    { id: 'off1', name: 'شاورما كايزر + بطاطس سوري', price: 99, img: 'shawrma qyzer.webp' },
+    { id: 'off1', name: 'شاورما سوري + بطاطس سوري', price: 99, img: 'shawrma qyzer.webp' },
     { id: 'off2', name: 'ماريا فراخ + باكت بطاطس', price: 99, img: 'marya2.jpeg' },
     { id: 'off3', name: 'فتة شاورما + باكت بطاطس', price: 99, img: 'with botato.webp' },
     { id: 'off4', name: 'ساندوتش كرسبي + باكت بطاطس', price: 99, img: 'sandawtch with botato.webp' },
     { id: 'off5', name: 'برجر لحمة + باكت بطاطس', price: 99, img: 'burrger op.webp' },
     { id: 'off6', name: 'برجر فراخ + باكت بطاطس', price: 99, img: 'burrger op.webp' },
     { id: 'off7', name: 'وجبة شاورما فراخ عربي + كايزر', price: 99, img: 'checken 1.jpeg' },
-    { id: 'off8', name: '3 كايزر شاورما فراخ', price: 99, img: '3.jpeg' }
+    { id: 'off8', name: '3 كايزر شاورما فراخ', price: 99, img: '3.jpeg' },
+    { id: 'off9', name: '2 كريب بطاطس اضافة استربس', price: 99, img: '2 crep.webp' }
   ]
 };
 
@@ -230,7 +267,7 @@ window.MENU = {
         { name: 'دقة', price: 10 },
         { name: 'مخلل', price: 10 },
         { name: 'سلطة', price: 10 },
-        { name: 'طماطم متبلة', price: 10 },
+        { name: 'طماطم متبلة', price: 15 },
         { name: 'خيار', price: 10 },
         { name: 'شطة زيت', price: 10 }
       ] },
@@ -243,14 +280,14 @@ window.MENU = {
         { name: 'حواوشي بلدي كبير', price: 50 }
       ] },
       { id: 'p', title: 'البيتزا', icon: '🍕', items: [
-        { name: 'بيتزا فراخ صغير', price: 110 },
-        { name: 'بيتزا فراخ كبير', price: 150 },
-        { name: 'بيتزا لحمة صغير', price: 110 },
-        { name: 'بيتزا لحمة كبير', price: 150 },
+        { name: 'بيتزا فراخ صغير', price: 115 },
+        { name: 'بيتزا فراخ كبير', price: 160 },
+        { name: 'بيتزا لحمة صغير', price: 115 },
+        { name: 'بيتزا لحمة كبير', price: 160 },
         { name: 'بيتزا مارجريتا صغير', price: 105 },
         { name: 'بيتزا مارجريتا كبير', price: 130 },
-        { name: 'بيتزا سجق صغير', price: 110 },
-        { name: 'بيتزا سجق كبير', price: 150 }
+        { name: 'بيتزا سجق صغير', price: 115 },
+        { name: 'بيتزا سجق كبير', price: 160 }
       ] },
       { id: 'c', title: 'الكريبات', icon: '🌯', items: [
         { name: 'كريب بانية', price: 90 },
@@ -261,8 +298,8 @@ window.MENU = {
         { name: 'كريب سوبر كرانشي', price: 100 },
         { name: 'كريب سجق', price: 100 },
         { name: 'كريب ميكس فراخ', price: 110 },
-        { name: 'كريب بطاطس', price: 30 },
-        { name: 'باكيت بطاطس صغير', price: 20 },
+        { name: 'كريب بطاطس', price: 45 },
+        { name: 'باكيت بطاطس صغير', price: 25 },
         { name: 'باكيت بطاطس وسط', price: 25 },
         { name: 'كريب شيش', price: 100 },
         { name: 'كريب كومبو', price: 150 },
@@ -275,7 +312,7 @@ window.MENU = {
         { name: 'إضافة بانية', price: 35 },
         { name: 'إضافة مشروم', price: 30 },
         { name: 'قطعة استربس', price: 35 },
-        { name: 'بطاطس إضافة استربس', price: 80 },
+        { name: 'بطاطس إضافة استربس', price: 90 },
         { name: 'بطاطس إضافة بانية', price: 80 },
         { name: 'بطاطس إضافة فراخ', price: 90 },
         { name: 'بطاطس إضافة كفتة', price: 75 },
@@ -300,8 +337,8 @@ window.MENU = {
       ] },
       { id: 'b', title: 'الكبدة', icon: '🍖', items: [
         { name: 'كبدة بلدي', price: 20 },
-        { name: 'كبدة فرنساوي وسط', price: 25 },
-        { name: 'كبدة فرنساوي كبير', price: 30 },
+        { name: 'كبدة فرنساوي وسط', price: 35 },
+        { name: 'كبدة فرنساوي كبير', price: 40 },
         { name: 'أرز بسمتي كبدة صغير', price: 60 },
         { name: 'أرز بسمتي كبدة كبير', price: 70 },
         { name: 'كيلو كبدة', price: 400 },
@@ -313,10 +350,10 @@ window.MENU = {
         { name: 'فراخ سوري كبير', price: 85 },
         { name: 'فراخ فينو', price: 90 },
         { name: 'كايزر 3 قطع فراخ', price: 150 },
-        { name: 'سوري بطاطس', price: 25 },
-        { name: 'بطاطس فينو صغير', price: 25 },
-        { name: 'بطاطس فينو كبير', price: 30 },
-        { name: 'فينو موتزريلا كبير', price: 35 }
+        { name: 'سوري بطاطس', price: 38 },
+        { name: 'بطاطس فينو صغير', price: 35 },
+        { name: 'بطاطس فينو كبير', price: 40 },
+        { name: 'فينو موتزريلا كبير', price: 50 }
       ] },
       { id: 'sk', title: 'ركن الشاورما بالكيلو', icon: '⚖️', items: [
         { name: 'ربع شاورما فراخ', price: 130 },
@@ -364,7 +401,7 @@ window.MENU = {
       ] },
       { id: 'am', title: 'ركن وجبات العربي', icon: '🍱', items: [
         { name: 'وجبة شاورما فراخ', price: 105 },
-        { name: 'شاورما عربي دبل فراخ', price: 90 },
+        { name: 'شاورما عربي دبل فراخ', price: 210 },
         { name: 'شاورما عربي عائلي فراخ', price: 390 }
       ] },
       { id: 'ap', title: 'ركن المقبلات', icon: '🥗', items: [
@@ -373,20 +410,20 @@ window.MENU = {
         { name: 'تومية سبايسي صغير', price: 15 },
         { name: 'تومية سبايسي كبير', price: 25 },
         { name: 'كاوسلو صغير', price: 20 },
-        { name: 'كاوسلو كبير', price: 30 },
-        { name: 'أرز بسمتي صغير', price: 25 },
-        { name: 'أرز بسمتي كبير', price: 30 },
+        { name: 'كاوسلو كبير', price: 25 },
+        { name: 'أرز بسمتي صغير', price: 30 },
+        { name: 'أرز بسمتي كبير', price: 35 },
         { name: 'مخلل صغير', price: 10 },
         { name: 'مخلل كبير', price: 20 },
-        { name: 'باكيت بطاطس صغير', price: 20 },
-        { name: 'باكيت بطاطس كبير', price: 35 },
-        { name: 'طحينة صغيرة', price: 20 },
-        { name: 'طحينة كبيرة', price: 30 }
+        { name: 'باكيت بطاطس صغير', price: 25 },
+        { name: 'باكيت بطاطس كبير', price: 30 },
+        { name: 'طحينة صغيرة', price: 10 },
+        { name: 'طحينة كبيرة', price: 15 }
       ] },
       { id: 'f', title: 'فراخ شواية', icon: '🍗', items: [
         { name: 'ربع فرخة ورك', price: 100 },
         { name: 'ربع فرخة صدر', price: 115 },
-        { name: 'نص فرخة شواية', price: 180 },
+        { name: 'نص فرخة شواية', price: 185 },
         { name: 'فرخة شواية', price: 350 },
         { name: 'أرز بسمتي', price: 30 }
       ] },
@@ -475,7 +512,7 @@ window.MENU = {
         { name: 'بيتزا لحمة صغير', price: 115 },
         { name: 'بيتزا لحمة كبير', price: 160 },
         { name: 'بيتزا مارجريتا صغير', price: 115 },
-        { name: 'بيتزا مارجريتا كبير', price: 160 },
+        { name: 'بيتزا مارجريتا كبير', price: 130 },
         { name: 'بيتزا سجق صغير', price: 115 },
         { name: 'بيتزا سجق كبير', price: 160 }
       ] },
@@ -489,13 +526,12 @@ window.MENU = {
         { name: 'كريب كرسبي', price: 80 },
         { name: 'كريب شاورما فراخ سادة', price: 90 },
         { name: 'كريب ميكس فراخ', price: 100 },
-        { name: 'كريب بطاطس صغير', price: 25 },
         { name: 'كريب بطاطس', price: 40 },
         { name: 'باكيت بطاطس صغير', price: 25 },
         { name: 'باكيت بطاطس وسط', price: 30 },
         { name: 'كريب شيش', price: 85 },
         { name: 'كريب كومبو', price: 150 },
-        { name: 'كريب ميكس جبن', price: 75 }
+        { name: 'كريب ميكس جبن', price: 90 }
       ] },
       { id: 'ec', title: 'إضافات كريب', icon: '🧀', items: [
         { name: 'إضافة جبنة', price: 25 },
@@ -542,7 +578,7 @@ window.MENU = {
         { name: 'فراخ فينو كبير', price: 95 },
         { name: 'كايزر 3 قطع فراخ', price: 125 },
         { name: 'سوري بطاطس', price: 30 },
-        { name: 'بطاطس سوري موتزريلا', price: 30 },
+        { name: 'بطاطس سوري موتزريلا', price: 40 },
         { name: 'بطاطس فينو صغير', price: 35 },
         { name: 'بطاطس فينو كبير', price: 40 },
         { name: 'فينو موتزريلا كبير', price: 50 }
@@ -671,7 +707,7 @@ window.MENU = {
   const lsGet = key => { try { return localStorage.getItem(key); } catch (e) { return null; } };
   const lsSet = (key, val) => { try { localStorage.setItem(key, val); } catch (e) {} };
 
-  const CFG = window.CONFIG, DATA = window.MENU, IMAGES = window.IMAGES || {}, C = window.claude;
+  const CFG = window.CONFIG, DATA = window.MENU, IMAGES = window.IMAGES || {}, IMAGES_SADAT = window.IMAGES_SADAT || {}, C = window.claude;
   const LOGO = CFG.logo;
   const KEYS = Object.keys(DATA);
 
@@ -680,8 +716,8 @@ window.MENU = {
   /* ترتيب ظهور الأقسام للزبون، وأي قسم مش مكتوب هنا بيجي بعدهم بترتيبه الأصلي */
   const CAT_ORDER = ['k', 'h', 't', 'c', 'm', 'p', 'f', 'g', 'r', 's', 'wm', 'sn', 'am', 'kf', 'ft', 'mr', 'sk'];
 
-  /* الأقسام اللي بتظهر صفوف بدون Cards */
-  const ROW_CATS = ['e', 'b', 'd', 'w', 'ec', 'em', 'ap'];
+  /* الأقسام اللي بتظهر صفوف بدون Cards (تم تفريغها لتظهر جميع الإضافات والأقسام كـ Cards بنفس الحجم) */
+  const ROW_CATS = ['ec'];
 
   const titles = {
     home: 'المؤمن | منيو سلسلة مطاعم كشري المؤمن',
@@ -741,7 +777,16 @@ window.MENU = {
   const saveCart = k => lsSet('mc_' + k, JSON.stringify(state.carts[k]));
   const cartSum = (k, f) => getCart(k).reduce((a, x) => a + f(x), 0);
 
-  const imgOf = (k, i) => i.m || (k === 'sadat' && window.IMAGES_SADAT && window.IMAGES_SADAT[i.n]) || IMAGES[i.n] || (M[k].cats.find(c => c.id === i.c) || {}).m || 'img/' + i.c + '.jpg';
+  /* البحث عن الصورة في كل القواميس والمينيوهات بحيث أي صورة تضاف في سنتريس أو السادات تسمّع في التاني تلقائياً */
+  const sharedItemImg = name => {
+    for (const key of KEYS) {
+      const found = M[key] && M[key].items.find(x => x.n === name && x.m);
+      if (found) return found.m;
+    }
+    return '';
+  };
+
+  const imgOf = (k, i) => i.m || sharedItemImg(i.n) || IMAGES[i.n] || IMAGES_SADAT[i.n] || (M[k].cats.find(c => c.id === i.c) || {}).m || 'img/' + i.c + '.jpg';
 
   const hideBrokenImages = () => $$('.im img').forEach(i => {
     i.onerror = () => i.classList.contains('cbi') ? i.closest('.cb').remove() : i.remove();
@@ -785,7 +830,7 @@ window.MENU = {
 
   const pagerH = (s, n) => `<div class="pg"><button data-c="pv"${s < 1 ? ' disabled' : ''}>السابق</button><span>${s + 1} من ${n}</span><button data-c="nx"${s >= n - 1 ? ' disabled' : ''}>التالي</button></div>`;
 
-  const itemCardH = (k, i) => `<article class="it${i.x ? ' x' : ''}${/([اإ]ضافة|[اإ]ضافات)/.test(i.n) ? ' row' : ''}">${i.x || i.b ? `<span class="bd">${i.x ? 'غير متاح' : esc(i.b)}</span>` : ''}<div class="im"><img src="${esc(imgOf(k, i))}" alt="${esc(i.n)}" loading="lazy"></div><div class="bo"><h3>${esc(i.n)}</h3>${i.d ? `<small>${esc(i.d)}</small>` : ''}<div class="pr">${esc(i.p)} ج.م${i.o ? `<s>${esc(i.o)}</s>` : ''}</div><button class="cta add" aria-label="أضف ${esc(i.n)} إلى السلة" data-add="${esc(i.id)}"${i.x ? ' disabled' : ''}>أضف +</button></div></article>`;
+  const itemCardH = (k, i) => `<article class="it${i.x ? ' x' : ''}">${i.x || i.b ? `<span class="bd">${i.x ? 'غير متاح' : esc(i.b)}</span>` : ''}<div class="im"><img src="${esc(imgOf(k, i))}" alt="${esc(i.n)}" loading="lazy"></div><div class="bo"><h3>${esc(i.n)}</h3>${i.d ? `<small>${esc(i.d)}</small>` : ''}<div class="pr">${esc(i.p)} ج.م${i.o ? `<s>${esc(i.o)}</s>` : ''}</div><button class="cta add" aria-label="أضف ${esc(i.n)} إلى السلة" data-add="${esc(i.id)}"${i.x ? ' disabled' : ''}>أضف +</button></div></article>`;
   const offerCardH = o => `<div class="it of"><div class="bo"><h3>${esc(o.t)}</h3>${o.d ? `<small>${esc(o.d)}</small>` : ''}<div class="pr">${esc(o.p)} ج.م</div></div></div>`;
 
   /* ---------- 3.5 الصفحات ---------- */
@@ -895,7 +940,7 @@ window.MENU = {
       const cards = c.id === 'o'
         ? (m.offers || []).map(offerCardH)
         : m.items.filter(i => i.c === c.id && !i.h).map(card);
-      const isRow = ROW_CATS.includes(c.id) || (c.id !== 'o' && c.id.startsWith('c') && c.id.length > 2);
+      const isRow = ROW_CATS.includes(c.id);
       h = `${pagerH(s, n)}<section class="sec"><div class="cb im"><img class="cbi" src="${esc(c.m || 'img/' + c.id + '.jpg')}" alt="${esc(c.n)}"></div><h2>${esc(c.n)}</h2><div class="grid${isRow ? ' rows' : ''}">${cards.join('')}</div></section>${pagerH(s, n)}`;
     }
     $('#lst').innerHTML = h;
