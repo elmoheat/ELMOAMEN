@@ -13,7 +13,7 @@ window.CONFIG = {
     ashmoun: 'https://maps.app.goo.gl/9craHpxFDpEa14un7?g_st=iw',
     bagour: 'https://maps.app.goo.gl/qJvkZeRhRHfpGRgM8?g_st=iw',
     santris: 'https://maps.app.goo.gl/cSG5aoTpFkDNCn2E7?g_st=iw',
-    matarya: 'https://maps.app.goo.gl/hZzYtPpNVanqHmma8?g_st=iw'
+    matarya: 'https://maps.app.goo.gl/hZzYtPpNVanqHmma8?g_st=iw',
   }
 };
 
@@ -103,8 +103,8 @@ window.IMAGES = {
   'زنجر 3 قطع': 'zen.jpg',
   'زنجر 4 قطع': 'zen.jpg',
   'شيش طاووق': 'sheshe.webp',
-  'مكسيكي': 'meal.jpeg',
-  'فاهيتا فراخ': '2.jpeg',
+  'مكسيكي': 'mv.jpeg',
+  'فاهيتا فراخ': 'mv.jpeg',
   'سندوتش كرسبي': '1.jpeg',
   'زنجر سبايسي': 's krespy.jpeg',
   'مكسيكي فراخ': 'checken mix.webp',
@@ -160,7 +160,6 @@ window.IMAGES_SADAT = {
   'فتة فاهيتا كبير': 'fahita.jpg',
   'فتة ميكسيكي كبير': 'fata mix.jpg',
   'ماريا ميكسيكي': 'marya.jpeg',
-  'عيش توست': 'i.jpg',
   'تقلية': 'taq.jpg',
   'صلصة': 'salasa.jpg',
   'شطة زيت': 'shata.jpg',
@@ -207,7 +206,7 @@ window.IMAGES_SADAT = {
   'إضافة سجق':'f.jpg',
   'إضافة لحمة':'v.jpg',
   'إضافة فراخ':'B.jpg',
-  '':'',
+  'عيش توست':'i.jpg',
  
 };
 
@@ -226,8 +225,6 @@ window.LIMITED_OFFERS = {
     { id: 'off9', name: '2 كريب بطاطس اضافة استربس', price: 99, img: '2 crep.webp' }
   ]
 };
-
-
 window.MENU = {
   sadat: {
     title: 'منيو السادات',
@@ -841,13 +838,13 @@ window.MENU = {
   function renderHome() {
     document.title = titles.home;
     const off = window.LIMITED_OFFERS;
-    const offerCard = off ? `<a class="opt promo-pulse" href="#offers">
+ const offerCard = off ? `<a class="opt promo-pulse" href="#offers" style="position:relative;overflow:hidden;min-height:260px;">
       <span class="promo-tag">🔥 عرض خاص • 99 ج.م</span>
-      <img class="promo-img" src="${esc(off.banner)}" alt="${esc(off.title)}">
-      <div class="tx">
-        <h2>${esc(off.title)}</h2>
-        <p>${esc(off.subtitle)}</p>
-        <span class="cta">شاهد العروض واطلب الآن</span>
+      <img src="${LOGO}" alt="شعار المؤمن" style="position:absolute;top:18px;left:50%;transform:translateX(-50%);width:170px;height:170px;object-fit:contain;z-index:2;pointer-events:none;">
+      <div class="tx" style="position:absolute;left:16px;bottom:16px;right:auto;width:270px;max-width:75%;padding:14px;border-radius:14px;z-index:3;">
+        <h2 style="font-size:1.1rem;margin-bottom:4px;">${esc(off.title || 'عروض الـ 99 جنيه')}</h2>
+        <p style="font-size:0.8rem;margin-bottom:10px;">${esc(off.subtitle)}</p>
+        <span class="cta" style="font-size:0.85rem;padding:8px 14px;">شاهد العروض واطلب الآن</span>
       </div>
     </a>` : '';
     $('#v').innerHTML = `<header class="top"><img src="${LOGO}" alt="شعار المؤمن"><b>المؤمن</b><a class="back" href="#contact">تواصل معنا</a></header>
@@ -1100,6 +1097,7 @@ ${ADMIN_TABS.map(([t, n]) => `<button data-do="tab:${t}" class="${state.adminTab
       $('#v').innerHTML = '<main><div class="hero"><h1>إدارة المنيو</h1><p>الصفحة دي لصاحب المنيو فقط. افتح الرابط بحسابه.</p><a class="cta" style="background:var(--o)" href="#">العودة للرئيسية</a></div></main>';
       return;
     }
+
     const tab = state.adminTab;
     if (tab === 'wa') return renderAdminWa();
     const D = state.drafts[tab] || (state.drafts[tab] = clone(M[tab]));
@@ -1207,3 +1205,7 @@ ${ADMIN_TABS.map(([t, n]) => `<button data-do="tab:${t}" class="${state.adminTab
   showView(false);
   connect();
 })();
+
+
+
+
